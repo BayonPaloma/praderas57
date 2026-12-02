@@ -1,0 +1,277 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat", sans-serif;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+h1 {
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+h3 {
+  font-weight: 400;
+}
+
+a {
+  text-decoration: none;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.2),
+    rgba(0, 0, 0, 0.45)
+  );
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: clamp(3rem, 7vw, 6rem);
+  margin: 0;
+}
+
+.hero-content p {
+  font-size: 20px;
+}
+
+.btn-hero {
+  padding: 10px 20px;
+  background-color: transparent;
+  color: white;
+  border: 1px solid white;
+  border-radius: 20px;
+  margin: 10px;
+}
+
+.btn-hero:hover {
+  background-color: white;
+  color: black;
+}
+
+.descripcion {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url(./assets/img/barrio_exterior.JPG);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 40vh;
+  color: white;
+}
+
+.desc-texto {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.desc-texto h2 {
+  font-size: 40px;
+  font-style: italic;
+  width: 70%;
+  margin: 0 auto;
+  padding-bottom: 12px;
+}
+
+.desc-texto p {
+  font-size: 24px;
+  margin: 0 auto;
+}
+
+/* SECCIÓN FINANCIACIÓN */
+.financiacion {
+  background-color: white; /* Tono arena/piedra suave para contrastar con las secciones oscuras */
+  color: #1c1c1c;
+  padding: 100px 20px;
+}
+
+.financiacion-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.financiacion-info h2 {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 24px 0;
+  color: #141414;
+}
+
+.financiacion-info p:nth-of-type(1) {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #333333;
+  margin: 0 0 16px 0;
+}
+
+.financiacion-info p:nth-of-type(2) {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555555;
+  margin: 0 0 36px 0;
+}
+
+/* Botón coherente con .btn-hero pero adaptado a fondo claro */
+.btn-financiacion {
+  display: inline-block;
+  padding: 14px 28px;
+  background-color: #405321;
+  color: #ffffff;
+  border: 1px solid #2c3e2d;
+  border-radius: 25px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-financiacion:hover {
+  background-color: transparent;
+  color: #2c3e2d;
+}
+
+/* Columna Derecha: Tarjeta */
+.financiacion-card {
+  background-color: #ccd2c0;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.card-titulo h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: #141414;
+}
+
+.card-titulo p {
+  font-size: 0.95rem;
+  color: #666666;
+  margin: 0 0 28px 0;
+  line-height: 1.5;
+}
+
+.card-beneficios {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card-beneficios li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.check-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: #e9ede9;
+  color: #2c3e2d;
+  font-size: 0.85rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.card-beneficios strong {
+  display: block;
+  font-size: 1rem;
+  color: #1c1c1c;
+  margin-bottom: 2px;
+}
+
+.card-beneficios span {
+  font-size: 0.9rem;
+  color: #666666;
+}
+
+.card-footer {
+  padding-top: 20px;
+  border-top: 1px solid #eeeeee;
+  text-align: center;
+}
+
+.badge-consulta {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2c3e2d;
+}
+
+/* Responsive para tablets y celulares */
+@media (max-width: 900px) {
+  .financiacion {
+    padding: 70px 20px;
+  }
+
+  .financiacion-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .financiacion-card {
+    padding: 30px 24px;
+  }
+}
