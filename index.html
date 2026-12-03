@@ -193,5 +193,114 @@
         </div>
       </div>
     </section>
+    <section class="galeria">
+      <div class="galeria-header">
+        <h2>Conocé Praderas 57</h2>
+        <p>
+          Cada rincón tiene algo para descubrir. Recorré nuestros espacios,
+          conocé las instalaciones y empezá a imaginar todo lo que podés vivir
+          acá.
+        </p>
+      </div>
+
+      <div class="galeria-grid">
+        <button class="galeria-item" data-index="0">
+          <img
+            src="./assets/img/barrio_exterior.webp"
+            alt="Entrada del barrio Praderas 57"
+          />
+        </button>
+
+        <button class="galeria-item" data-index="1">
+          <img
+            src="./assets/img/calle_entrada.webp"
+            alt="Calle principal de entrada a Praderas 57"
+          />
+        </button>
+
+        <button class="galeria-item" data-index="2">
+          <img
+            src="./assets/img/entrada_lateral.webp"
+            alt="Calle con bosque de entrada lateral"
+          />
+        </button>
+
+        <button class="galeria-item" data-index="3">
+          <img
+            src="./assets/img/plaza.webp"
+            alt="Plaza de juegos de Praderas 57"
+          />
+        </button>
+
+        <button class="galeria-item" data-index="4">
+          <img
+            src="./assets/img/sector_recreativo.webp"
+            alt="Sector recreativo"
+          />
+        </button>
+
+        <button class="galeria-item" data-index="5">
+          <img
+            src="./assets/img/cancha_padel.webp"
+            alt="Cancha de pádel de Praderas 57"
+          />
+        </button>
+
+        <button class="galeria-item" data-index="6">
+          <img
+            src="./assets/img/aerea_house.webp"
+            alt="Vista aérea del house, pileta y cancha de pádel"
+          />
+        </button>
+
+        <button class="galeria-item" data-index="7">
+          <img
+            src="./assets/img/aerea_entrada.webp"
+            alt="Vista aérea de la entrada de Praderas 57 y sus casas"
+          />
+        </button>
+
+        <button class="galeria-item" data-index="8">
+          <img
+            src="./assets/img/aerea_laguna.webp"
+            alt="Vista aérea de la laguna de Praderas 57"
+          />
+        </button>
+
+        <button class="galeria-item" data-index="9">
+          <img
+            src="./assets/img/aera_2etapa.webp"
+            alt="Vista aérea de la segunda etapa de Praderas 57"
+          />
+        </button>
+      </div>
+    </section>
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">
+        &times;
+      </button>
+      <button
+        class="lightbox-nav lightbox-prev"
+        id="lightboxPrev"
+        aria-label="Anterior"
+      >
+        &#10094;
+      </button>
+
+      <figure class="lightbox-content">
+        <img id="lightboxImg" src="" alt="" />
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+
+      <button
+        class="lightbox-nav lightbox-next"
+        id="lightboxNext"
+        aria-label="Siguiente"
+      >
+        &#10095;
+      </button>
+    </div>
+
+    <script src="./script.js" defer></script>
   </body>
 </html>
