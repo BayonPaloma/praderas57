@@ -38,7 +38,44 @@
     <link rel="manifest" href="./assets/favicon/site.webmanifest" />
   </head>
   <body>
-    <section class="hero">
+    <header class="navbar" id="navbar">
+      <div class="navbar-container">
+        <a href="#inicio" class="navbar-logo">
+          <img
+            src="./assets/img/logo_horizontal.webp"
+            alt="Praderas 57"
+            class="logo-blanco"
+          />
+          <img
+            src="./assets/img/logo_horizontal.svg"
+            alt="Praderas 57"
+            class="logo-verde"
+          />
+        </a>
+
+        <nav class="navbar-links" id="navbarLinks">
+          <a href="#inicio">Inicio</a>
+          <a href="#financiacion">Financiación</a>
+          <a href="#nueva-etapa">Segunda etapa</a>
+          <a href="#datos">Amenities</a>
+          <a href="#galeria">Galería</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+        <button
+          class="navbar-toggle"
+          id="navbarToggle"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero" id="inicio">
       <video class="hero-video" autoplay muted loop playsinline>
         <source src="./assets/vid/dron_vertical.webm" type="video/mp4" />
         Tu navegador no soporta videos.
@@ -69,7 +106,7 @@
       </div>
     </section>
 
-    <section class="financiacion">
+    <section class="financiacion" id="financiacion">
       <div class="financiacion-container">
         <div class="financiacion-info">
           <h2>El lugar que imaginás, más cerca de lo que pensás.</h2>
@@ -124,7 +161,7 @@
         </div>
       </div>
     </section>
-    <section class="nueva-etapa">
+    <section class="nueva-etapa" id="nueva-etapa">
       <div class="etapa-texto">
         <span class="etapa-badge">Lanzamiento · Etapa II</span>
         <h2>Barrio Praderas 57 lanza su nueva etapa</h2>
@@ -165,7 +202,7 @@
       </div>
 
       <div class="parallax-3"></div>
-      <div class="cifras">
+      <section class="cifras" id="datos">
         <div class="cifras-grid">
           <div class="cifra-item">
             <span class="cifra-numero" data-valor="50">0</span>
@@ -182,7 +219,7 @@
             <span class="cifra-label">Lotes</span>
           </div>
         </div>
-      </div>
+      </section>
     </section>
     <section class="amenities">
       <div class="amenities-grid">
@@ -212,7 +249,7 @@
         </div>
       </div>
     </section>
-    <section class="galeria">
+    <section class="galeria" id="galeria">
       <div class="galeria-header">
         <h2>Conocé Praderas 57</h2>
         <p>

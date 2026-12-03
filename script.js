@@ -77,6 +77,40 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 });
 
+// menu
+
+const navbar = document.getElementById("navbar");
+const navbarToggle = document.getElementById("navbarToggle");
+const navbarLinks = document.getElementById("navbarLinks");
+
+function actualizarNavbar() {
+  navbar.classList.toggle("scrolled", window.scrollY > 50);
+}
+
+window.addEventListener("scroll", actualizarNavbar, {
+  passive: true,
+});
+
+actualizarNavbar();
+
+navbarToggle.addEventListener("click", () => {
+  const abierto = navbarLinks.classList.toggle("active");
+
+  navbarToggle.setAttribute("aria-expanded", abierto);
+  navbarToggle.setAttribute(
+    "aria-label",
+    abierto ? "Cerrar menú" : "Abrir menú",
+  );
+});
+
+navbarLinks.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navbarLinks.classList.remove("active");
+    navbarToggle.setAttribute("aria-expanded", "false");
+    navbarToggle.setAttribute("aria-label", "Abrir menú");
+  });
+});
+
 // galerias de imagenes
 const items = document.querySelectorAll(".galeria-item");
 const lightbox = document.getElementById("lightbox");
