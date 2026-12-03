@@ -225,6 +225,7 @@ a {
   display: flex;
   align-items: flex-start;
   gap: 14px;
+  transition: transform 0.25s ease;
 }
 
 .check-icon {
@@ -240,6 +241,10 @@ a {
   font-size: 12px;
   font-weight: 700;
   margin-top: 2px;
+}
+
+.card-beneficios li:hover {
+  transform: translateY(-4px);
 }
 
 .card-beneficios strong {
@@ -277,6 +282,11 @@ a {
   font-weight: 600;
   font-size: 44px;
   margin-bottom: 16px;
+  transition: transform 0.25s ease;
+}
+
+.etapa-texto h2:hover {
+  transform: translateY(-4px);
 }
 
 .linea-enfasis {
@@ -350,6 +360,11 @@ a {
   align-items: center;
   justify-content: center;
   gap: 20px;
+  transition: transform 0.25s ease;
+}
+
+.texto-intercalado h2:hover {
+  transform: translateY(-4px);
 }
 
 .titulo-enfasis::before,
@@ -404,6 +419,11 @@ a {
   line-height: 1;
   color: #285321;
   margin-bottom: 10px;
+  transition: transform 0.25s ease;
+}
+
+.cifra-numero:hover {
+  transform: translateY(-4px);
 }
 
 .cifra-label {
@@ -434,6 +454,11 @@ a {
 
 .amenities-item {
   color: #285321;
+  transition: transform 0.25s ease;
+}
+
+.amenities-item:hover {
+  transform: translateY(-4px);
 }
 
 .amenities i {
@@ -462,6 +487,11 @@ a {
   color: #285321;
   font-size: 40px;
   margin-bottom: 15px;
+  transition: transform 0.25s ease;
+}
+
+.galeria-header h2:hover {
+  transform: translateY(-4px);
 }
 
 .galeria-header p {
