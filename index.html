@@ -377,6 +377,79 @@
       </button>
     </div>
 
+    <section class="contacto" id="contacto">
+      <div class="texto">
+        <h2>¿Tenés alguna consulta?</h2>
+        <h3>¡No dudes en contactarnos!</h3>
+      </div>
+      <div class="form-container">
+        <form
+          action="https://formsubmit.co/bayonpaloma@gmail.com"
+          method="POST"
+        >
+          <div class="form-group">
+            <label for="nombre">Nombre:</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Nombre"
+              required
+            />
+          </div>
+          <div class="fila">
+            <div class="form-group">
+              <label for="telefono">Teléfono:</label>
+              <input
+                type="tel"
+                id="telefono"
+                name="telefono"
+                placeholder="Teléfono"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email:</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Email"
+                required
+              />
+            </div>
+          </div>
+          <div class="form-group mensaje">
+            <label for="texto"
+              >Mensaje <span class="opcional">(Opcional)</span>
+            </label>
+            <textarea
+              id="texto"
+              name="mensaje"
+              placeholder="Escribí tu mensaje"
+            ></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Enviar</button>
+          <input type="hidden" name="_next" value="https://www.com.ar/" />
+          <input type="hidden" name="_captcha" value="false" />
+        </form>
+      </div>
+    </section>
+    <script src="./script.js" defer></script>
+    <div id="customPopup" class="popup-overlay">
+      <div class="popup-content">
+        <div class="popup-icon">
+          <i class="fa-regular fa-circle-check"></i>
+        </div>
+        <h2>¡Mensaje Enviado!</h2>
+        <p>
+          Gracias por comunicarte con nosotros. En breve nos pondremos en
+          contacto.
+        </p>
+        <button id="closePopup" class="btn-popup-close">Entendido</button>
+      </div>
+    </div>
+
     <script src="./script.js" defer></script>
   </body>
 </html>
