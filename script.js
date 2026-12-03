@@ -1,3 +1,34 @@
+// animacion
+document.addEventListener("DOMContentLoaded", () => {
+  const observerOptions = {
+    root: null,
+    threshold: 0.3,
+  };
+
+  const revealCallback = (entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("revealed");
+        observer.unobserve(entry.target);
+      }
+    });
+  };
+
+  const revealObserver = new IntersectionObserver(
+    revealCallback,
+    observerOptions,
+  );
+
+  const elementsToAnimate = document.querySelectorAll(
+    ".desc-texto h2, .desc-texto p, .financiacion-info, .financiacion-card, .etapa-texto span, .etapa-texto h2, .etapa-texto p, .texto-intercalado, .amenities-item, .galeria-header h2, .galeria-header p",
+  );
+
+  elementsToAnimate.forEach((el) => {
+    el.classList.add("reveal-hidden");
+    revealObserver.observe(el);
+  });
+});
+
 // animacion numeros
 document.addEventListener("DOMContentLoaded", () => {
   const numeros = document.querySelectorAll(".cifra-numero");
