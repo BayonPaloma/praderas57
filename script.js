@@ -1,3 +1,52 @@
+// animacion numeros
+document.addEventListener("DOMContentLoaded", () => {
+  const numeros = document.querySelectorAll(".cifra-numero");
+
+  const animarContador = (elemento) => {
+    const objetivo = parseInt(elemento.dataset.valor);
+    const duracion = 2000; // 2 segundos
+    const inicio = performance.now();
+
+    const actualizar = (tiempoActual) => {
+      const progreso = Math.min((tiempoActual - inicio) / duracion, 1);
+
+      // Efecto de desaceleración al llegar al final
+      const suavizado = 1 - Math.pow(1 - progreso, 4);
+
+      const valorActual = Math.floor(suavizado * objetivo);
+
+      elemento.textContent = valorActual;
+
+      if (progreso < 1) {
+        requestAnimationFrame(actualizar);
+      } else {
+        elemento.textContent = objetivo;
+      }
+    };
+
+    requestAnimationFrame(actualizar);
+  };
+
+  const observer = new IntersectionObserver(
+    (entradas, observer) => {
+      entradas.forEach((entrada) => {
+        if (entrada.isIntersecting) {
+          animarContador(entrada.target);
+          observer.unobserve(entrada.target);
+        }
+      });
+    },
+    {
+      threshold: 0.5,
+    },
+  );
+
+  numeros.forEach((numero) => {
+    observer.observe(numero);
+  });
+});
+
+// galerias de imagenes
 const items = document.querySelectorAll(".galeria-item");
 const lightbox = document.getElementById("lightbox");
 const lightboxImg = document.getElementById("lightboxImg");
