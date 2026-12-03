@@ -414,6 +414,36 @@ a {
   color: #142a11;
 }
 
+.amenities {
+  background-color: #f2f4ef;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+
+.amenities-grid {
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.amenities-item {
+  color: #285321;
+}
+
+.amenities i {
+  font-size: 60px;
+}
+
+.amenities p {
+  font-size: 20px;
+}
+
 @media (max-width: 900px) {
   .desc-texto {
     width: 85%;
