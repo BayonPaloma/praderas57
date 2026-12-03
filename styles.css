@@ -176,7 +176,7 @@ a {
 .btn-financiacion {
   display: inline-block;
   padding: 14px 28px;
-  background-color: #405321;
+  background-color: #285321;
   color: #ffffff;
   border: 1px solid #2c3e2d;
   border-radius: 25px;
@@ -236,7 +236,7 @@ a {
   height: 26px;
   border-radius: 50%;
   background-color: #e9ede9;
-  color: #405321;
+  color: #285321;
   font-size: 12px;
   font-weight: 700;
   margin-top: 2px;
@@ -252,6 +252,66 @@ a {
 .card-beneficios span {
   font-size: 0.9rem;
   color: #666666;
+}
+
+.nueva-etapa {
+  background: radial-gradient(circle at top center, #26492b 0%, #18301c 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.etapa-texto {
+  max-width: 780px;
+  padding: 60px 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.etapa-texto h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+  font-size: 44px;
+  margin-bottom: 16px;
+}
+
+.linea-enfasis {
+  height: 1px;
+  width: 88%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    #d4c5a1 50%,
+    transparent 100%
+  );
+  margin-bottom: 32px;
+}
+
+.etapa-badge {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #d4c5a1;
+}
+
+.etapa-texto p:nth-of-type(1) {
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0 0 20px 0;
+}
+
+.etapa-texto p:nth-of-type(2) {
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.7;
+  margin: 0;
 }
 
 @media (max-width: 900px) {
