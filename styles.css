@@ -844,6 +844,30 @@ section[id] {
   text-align: center;
 }
 
+.insta {
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.insta h2 {
+  color: #285321;
+  font-size: 36px;
+}
+
+.publicaciones {
+  margin: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.instagram-media {
+  overflow: hidden !important;
+  border-radius: 12px !important;
+}
+
 .contacto {
   display: flex;
   flex-direction: column;
@@ -857,6 +881,7 @@ section[id] {
 
 .contacto h2 {
   color: #285321;
+  font-size: 36px;
 }
 
 form {
@@ -1110,6 +1135,12 @@ form {
 
   .galeria-item:nth-child(n + 7) {
     grid-row: span 2;
+  }
+
+  .mapa {
+    width: 100%;
+    height: 350px;
+    border-radius: 12px;
   }
 
   .contacto {
