@@ -422,14 +422,6 @@ section[id] {
   margin-bottom: 32px;
 }
 
-.etapa-badge {
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 2.5px;
-  text-transform: uppercase;
-  color: #d4c5a1;
-}
-
 .etapa-texto p:nth-of-type(1) {
   font-size: 1.15rem;
   font-weight: 400;
@@ -1064,6 +1056,13 @@ form {
 
   .financiacion-info h2 {
     font-size: 34px;
+  }
+  .ubi-contenedor {
+    flex-direction: column;
+  }
+
+  .publicaciones {
+    grid-template-columns: repeat(1, 1fr);
   }
 }
 
