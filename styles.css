@@ -26,6 +26,7 @@ h3 {
 
 a {
   text-decoration: none;
+  color: white;
 }
 
 .navbar {
@@ -1037,6 +1038,56 @@ form {
 .btn-popup-close:hover {
   background-color: #173713;
   color: white;
+}
+
+footer {
+  background-color: #285321;
+
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  color: white;
+  font-weight: 350;
+
+  padding: 60px 20px 30px 20px;
+  margin-top: 100px;
+}
+
+.footer-container {
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+}
+
+footer img {
+  max-width: 100px;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer a:hover {
+  color: #637d2a;
+}
+
+footer a {
+  font-weight: 400;
+}
+
+.columna-logo {
+  display: flex;
+  max-width: 400px;
+  gap: 40px;
+}
+
+.copyright {
+  text-align: center;
+  padding-top: 40px;
+  font-weight: 200;
+}
+
+.copyright a {
+  text-decoration: underline;
 }
 
 @media (max-width: 900px) {
