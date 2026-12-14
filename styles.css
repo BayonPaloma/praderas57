@@ -397,6 +397,7 @@ section[id] {
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding-bottom: 0px;
 }
 
 .etapa-texto h2 {
@@ -444,6 +445,85 @@ section[id] {
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+}
+
+.glass-card {
+  width: 100%;
+  max-width: 600px;
+  padding: 32px;
+  margin: 40px;
+  border-radius: 40px;
+
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(212, 197, 161, 0.35);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  text-align: left;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(212, 197, 161, 0.65);
+}
+
+.glass-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #d4c5a1;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.glass-info h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 6px 0;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.glass-financiacion {
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: #d4c5a1;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.btn-glass {
+  padding: 14px 32px;
+  border-radius: 50px;
+  background: #d4c5a1;
+  color: #18301c;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(212, 197, 161, 0.2);
+}
+
+.btn-glass:hover {
+  background: #ffffff;
+  color: #18301c;
+  transform: scale(1.03);
 }
 
 .parallax-1 {
@@ -1269,6 +1349,21 @@ footer a {
   .titulo-enfasis::before,
   .titulo-enfasis::after {
     display: none;
+  }
+
+  .glass-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 28px 24px;
+  }
+
+  .glass-info h3 {
+    font-size: 24px;
+  }
+
+  .btn-glass {
+    width: 100%;
+    text-align: center;
   }
 
   .amenities {
