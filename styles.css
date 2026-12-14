@@ -1099,26 +1099,10 @@ footer a {
   text-decoration: underline;
 }
 
-@media (max-width: 900px) {
-  .desc-texto {
-    width: 85%;
-  }
-
-  .financiacion {
-    padding: 70px 30px;
-  }
-
-  .financiacion-container {
-    grid-template-columns: 1fr;
-    gap: 40px;
-    max-width: 650px;
-  }
-
-  .financiacion-info h2 {
-    font-size: 34px;
-  }
-  .amenities-grid {
-    grid-template-columns: repeat(3, 1fr);
+@media (max-width: 1000px) {
+  .instagram-media {
+    min-width: 0 !important;
+    max-width: 100% !important;
   }
 
   .mapa {
@@ -1180,17 +1164,50 @@ footer a {
     transition: background-color 0.2s ease;
   }
 
-  .ubi-contenedor {
-    flex-direction: column;
-    gap: 0px;
-  }
-
   .btn-mapa:active {
     background-color: #173713;
   }
 
+  .ubi-contenedor {
+    flex-direction: column;
+    gap: 0px;
+  }
+}
+
+@media (max-width: 900px) {
+  .desc-texto {
+    width: 85%;
+  }
+
+  .financiacion {
+    padding: 70px 30px;
+  }
+
+  .financiacion-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    max-width: 650px;
+  }
+
+  .financiacion-info h2 {
+    font-size: 34px;
+  }
+  .amenities-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .ubicacion h2 {
+    font-size: 36px;
+    max-width: 600px;
+    padding-bottom: 16px;
+  }
+
   .publicaciones {
     grid-template-columns: repeat(1, 1fr);
+  }
+
+  .footer-container {
+    gap: 60px;
   }
 }
 
@@ -1547,5 +1564,10 @@ footer a {
 
   .financiacion-card {
     padding: 24px 18px;
+  }
+
+  .cifras-grid {
+    display: flex;
+    flex-direction: column;
   }
 }
