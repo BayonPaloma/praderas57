@@ -796,6 +796,15 @@ section[id] {
   gap: 80px;
 }
 
+.ubi-mapa-mobile {
+  display: none;
+}
+
+.mapa {
+  height: 400px;
+  width: 600px;
+}
+
 .ubicacion h2 {
   text-align: center;
   margin: 30px 0px 10px 0px;
@@ -1111,8 +1120,73 @@ footer a {
   .amenities-grid {
     grid-template-columns: repeat(3, 1fr);
   }
+
+  .mapa {
+    display: none !important;
+  }
+
+  .ubi-mapa {
+    aspect-ratio: auto;
+    width: 100%;
+    margin-bottom: 24px;
+  }
+
+  .ubi-mapa-mobile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding: 28px 20px;
+    background-color: #ffffff;
+    border: 1px solid #e1eae0;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(40, 83, 33, 0.08);
+  }
+
+  .ubi-mapa-mobile > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: #e1eae0;
+    color: #285321;
+    font-size: 24px;
+  }
+
+  .ubi-mapa-mobile p {
+    margin: 0;
+    color: #285321;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .btn-mapa {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 320px;
+    padding: 14px 20px;
+    background-color: #285321;
+    color: #ffffff;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+  }
+
   .ubi-contenedor {
     flex-direction: column;
+    gap: 0px;
+  }
+
+  .btn-mapa:active {
+    background-color: #173713;
   }
 
   .publicaciones {
@@ -1171,6 +1245,23 @@ footer a {
     background: #285321;
   }
 
+  .nueva-etapa {
+    padding: 28px;
+  }
+
+  .titulo-enfasis::before,
+  .titulo-enfasis::after {
+    display: none;
+  }
+
+  .amenities {
+    padding-top: 40px;
+  }
+
+  .galeria {
+    padding-top: 20px;
+  }
+
   .galeria-grid {
     grid-template-columns: repeat(2, 1fr);
     grid-auto-rows: 150px;
@@ -1194,10 +1285,33 @@ footer a {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .ubicacion {
+    padding: 25px 16px 35px;
+  }
+
+  .ubicacion h2 {
+    font-size: 27px;
+    line-height: 1.3;
+    margin: 15px 0 25px;
+  }
+
+  .ubi-contenedor {
+    width: 100%;
+    gap: 0px;
+  }
+
+  .ubi-mapa {
+    width: 100%;
+    max-width: 100%;
+  }
+
   .mapa {
     width: 100%;
-    height: 350px;
-    border-radius: 12px;
+    height: 260px;
+  }
+
+  .ubicacion-lista {
+    width: 100%;
   }
 
   .contacto {
@@ -1382,11 +1496,6 @@ footer a {
 
   .card-beneficios li div span {
     font-size: 13px;
-  }
-
-  .cifra-grid {
-    grid-template-columns: 1fr;
-    gap: 12px;
   }
 
   .cifra-item {
