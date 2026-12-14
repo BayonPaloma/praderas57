@@ -1307,9 +1307,9 @@ footer a {
   }
 
   .ubicacion h2 {
-    font-size: 27px;
-    line-height: 1.3;
-    margin: 15px 0 25px;
+    font-size: 32px;
+    max-width: 500px;
+    padding-bottom: 16px;
   }
 
   .ubi-contenedor {
@@ -1329,6 +1329,11 @@ footer a {
 
   .ubicacion-lista {
     width: 100%;
+  }
+
+  .insta h2 {
+    max-width: 500px;
+    text-align: center;
   }
 
   .contacto {
