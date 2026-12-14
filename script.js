@@ -78,37 +78,51 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // menu
-
 const navbar = document.getElementById("navbar");
 const navbarToggle = document.getElementById("navbarToggle");
 const navbarLinks = document.getElementById("navbarLinks");
+const menuOverlay = document.getElementById("menuOverlay");
 
 function actualizarNavbar() {
   navbar.classList.toggle("scrolled", window.scrollY > 50);
 }
 
+function cerrarMenu() {
+  navbarLinks.classList.remove("active");
+  menuOverlay.classList.remove("active");
+
+  navbarToggle.setAttribute("aria-expanded", "false");
+  navbarToggle.setAttribute("aria-label", "Abrir menú");
+}
+
+function abrirMenu() {
+  navbarLinks.classList.add("active");
+  menuOverlay.classList.add("active");
+
+  navbarToggle.setAttribute("aria-expanded", "true");
+  navbarToggle.setAttribute("aria-label", "Cerrar menú");
+}
+
+actualizarNavbar();
+
 window.addEventListener("scroll", actualizarNavbar, {
   passive: true,
 });
 
-actualizarNavbar();
-
 navbarToggle.addEventListener("click", () => {
-  const abierto = navbarLinks.classList.toggle("active");
+  const abierto = navbarLinks.classList.contains("active");
 
-  navbarToggle.setAttribute("aria-expanded", abierto);
-  navbarToggle.setAttribute(
-    "aria-label",
-    abierto ? "Cerrar menú" : "Abrir menú",
-  );
+  if (abierto) {
+    cerrarMenu();
+  } else {
+    abrirMenu();
+  }
 });
 
+menuOverlay.addEventListener("click", cerrarMenu);
+
 navbarLinks.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navbarLinks.classList.remove("active");
-    navbarToggle.setAttribute("aria-expanded", "false");
-    navbarToggle.setAttribute("aria-label", "Abrir menú");
-  });
+  link.addEventListener("click", cerrarMenu);
 });
 
 // galerias de imagenes
