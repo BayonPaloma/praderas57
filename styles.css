@@ -1716,6 +1716,11 @@ footer a {
   .contacto h2 {
     font-size: 28px;
   }
+
+  .form-container {
+    width: 100%;
+    padding: 24px;
+  }
 }
 
 @media (max-width: 380px) {
@@ -1750,10 +1755,5 @@ footer a {
 
   .contacto .texto {
     padding-bottom: 0px;
-  }
-
-  .form-container {
-    width: 100%;
-    padding: 24px;
   }
 }
