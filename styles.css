@@ -1360,7 +1360,7 @@ footer a {
   .footer-container {
     flex-direction: column;
     align-items: center;
-    gap: 40px;
+    gap: 4px;
   }
 
   .columna-logo {
@@ -1499,6 +1499,18 @@ footer a {
     border-radius: 16px;
   }
 
+  .texto-intercalado {
+    padding: 0px 16px;
+  }
+
+  .texto-intercalado h2 {
+    font-size: 28px;
+  }
+
+  .texto-intercalado p {
+    font-size: 18px;
+  }
+
   .card-titulo h3 {
     font-size: 21px;
   }
@@ -1551,6 +1563,18 @@ footer a {
   }
   .amenities-grid {
     grid-template-columns: repeat(1, 1fr);
+  }
+
+  .galeria-header h2 {
+    font-size: 28px;
+  }
+
+  .insta h2 {
+    font-size: 28px;
+  }
+
+  .contacto h2 {
+    font-size: 28px;
   }
 }
 
